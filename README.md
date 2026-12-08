@@ -21,6 +21,10 @@
   <tr><td>3</td><td>Практическая работа №3 — Оптимизация изображений</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Практическая%20работа_3.md">открыть</a></td></tr>
   <tr><td>4</td><td>Практическая работа №4 — адаптив</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/практическая%20работа%20№%204.md">открыть</a></td></tr>
   <tr><td>5</td><td>Практическая работа №5 — сниппеты, seo-теги, семантическая разметка</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/практическая%20работа_5.md">открыть</a></td></tr>
+  <tr><td>6</td><td>Практическая работа №6 – Short polling</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/практическая%20работа%20№6.md">открыть</a></td></tr>
+  <tr><td>7</td><td>Практическая работа №7 – long polling</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/пр%20№7.md">открыть</a></td></tr>
+   <tr><td>8</td><td>Практическая работа №8 – sse</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/пр%20№8.md">открыть</a></td></tr>
+  <tr><td>8</td><td>Практическая работа №9 – websocket</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/pr%209.md">открыть</a></td></tr>
 </table>
 
 <h2>Домашние работы</h2>
