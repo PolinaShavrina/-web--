@@ -84,6 +84,100 @@ index.html
   </tr>
 </table>
 
+
+
+
+server.js
+
+<table>
+  <tr>
+    <td>
+
+    const { WebSocketServer } = require('ws');
+    
+    const PORT = 8080;
+    const MAX_MESSAGE_BYTES = 2048;         // ограничение размера сообщения
+    const ALLOWED_ORIGINS = ['null', 'http://127.0.0.1:8080', 'http://localhost:8080'];
+    
+    const server = new WebSocketServer({
+      port: PORT,
+      maxPayload: MAX_MESSAGE_BYTES,
+      // Проверка Origin на этапе handshake
+      verifyClient: (info, cb) => {
+        const origin = info.origin || 'null';
+        if (ALLOWED_ORIGINS.includes(origin)) return cb(true);
+        return cb(false, 403, 'Origin not allowed');
+      }
+    });
+    
+    let nextClientId = 1;
+    
+    server.on('connection', (socket, req) => {
+      socket.clientId = nextClientId++;
+      socket.isAlive = true;
+    
+      console.log(`[connect] client #${socket.clientId}, origin=${req.headers.origin || 'null'}`);
+    
+      socket.send(JSON.stringify({
+        type: 'system',
+        text: `Соединение установлено. Ваш id: ${socket.clientId}`,
+        ts: Date.now()
+      }));
+    
+      socket.on('pong', () => { socket.isAlive = true; });
+    
+      socket.on('message', (raw) => {
+        try {
+          const text = raw.toString();
+          if (text.length > MAX_MESSAGE_BYTES) {
+            socket.send(JSON.stringify({ type: 'error', text: 'Слишком длинное сообщение' }));
+            return;
+          }
+    
+          const payload = JSON.stringify({
+            type: 'chat',
+            clientId: socket.clientId,
+            text,
+            ts: Date.now()
+          });
+    
+          // Рассылка всем открытым клиентам
+          for (const client of server.clients) {
+            if (client.readyState === client.OPEN) client.send(payload);
+          }
+        } catch (e) {
+          console.error('[message] error:', e.message);
+          socket.send(JSON.stringify({ type: 'error', text: 'Ошибка обработки сообщения' }));
+        }
+      });
+    
+      socket.on('error', (err) => console.error(`[error] client #${socket.clientId}:`, err.message));
+    
+      socket.on('close', (code, reason) => {
+        console.log(`[close] client #${socket.clientId}, code=${code}, reason=${reason}`);
+      });
+    });
+    
+    // Heartbeat: раз в 30 с проверяем, жив ли клиент
+    const heartbeat = setInterval(() => {
+      for (const client of server.clients) {
+        if (client.isAlive === false) {
+          client.terminate();
+          continue;
+        }
+        client.isAlive = false;
+        client.ping();
+      }
+    }, 30000);
+    
+    server.on('close', () => clearInterval(heartbeat));
+    
+    console.log(`ws://127.0.0.1:${PORT}`);
+      
+    </td>
+  </tr>
+</table>
+
  Ответы на контрольные вопросы
 Чем WebSocket отличается от HTTP-опроса?
 HTTP-опрос (Short/Long Polling) — это отдельные HTTP-запросы; при Short Polling клиент постоянно шлёт запросы, при Long Polling — держит запрос до события. WebSocket после одного HTTP-handshake переходит на постоянное двустороннее соединение: и клиент, и сервер могут отправлять сообщения в любой момент без новых запросов. Это меньше накладных расходов на заголовки и ниже задержка, но сложнее в реализации (свой сервер, безопасность, переподключение).
