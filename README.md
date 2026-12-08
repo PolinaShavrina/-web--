@@ -24,7 +24,7 @@
   <tr><td>6</td><td>Практическая работа №6 – Short polling</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/практическая%20работа%20№6.md">открыть</a></td></tr>
   <tr><td>7</td><td>Практическая работа №7 – long polling</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/пр%20№7.md">открыть</a></td></tr>
    <tr><td>8</td><td>Практическая работа №8 – sse</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/пр%20№8.md">открыть</a></td></tr>
-  <tr><td>8</td><td>Практическая работа №9 – websocket</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/pr%209.md">открыть</a></td></tr>
+  <tr><td>9</td><td>Практическая работа №9 – websocket</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/pr%209.md">открыть</a></td></tr>
 </table>
 
 <h2>Домашние работы</h2>
