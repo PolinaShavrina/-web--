@@ -27,6 +27,7 @@
   <tr><td>9</td><td>Практическая работа №9 – websocket</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/pr%209.md">открыть</a></td></tr>
   <tr><td>13</td><td>Практическая работа №12 – редиректы</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/redirect.zip">открыть</a></td></tr>
   <tr><td>13</td><td>Практическая работа №13 – HTTPS</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0.docx">открыть</a></td></tr>
+  <tr><td>15</td><td>Практическая работа №15 – Практическая работа №15. SEO-аудит и валидация своего сайта</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/pr_works/Практическая%20работа_15.pdf">открыть</a></td></tr>
 </table>
 
 <h2>Домашние работы</h2>
