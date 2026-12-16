@@ -74,6 +74,6 @@
   <tr><td>3</td><td>Практическая работа 3. Создание и реализация стратегии контент-маркетинга, написание SEO-оптимизированного контента.</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/educational%20practice/pr3-kontent-marketing.pdf">открыть</a></td></tr>
   <tr><td>4</td><td>Тема 4: Социальный медиа маркетинг: разработка и реализация стратегии продвижения в социальных сетях.</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/educational%20practice/pr4-smm.pdf">открыть</a></td></tr>
   <tr><td>5</td><td>Тема 5: Мобильный маркетинг: разработка мобильной стратегии, адаптация сайта под мобильные устройства и улучшение мобильного пользовательского опыта.</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/educational%20practice/pr5-mobilnyy-marketing.pdf">открыть</a></td></tr>
-  <tr><td>5</td><td>Тема 6: Email-маркетинг: разработка и тестирование стратегий электронной коммуникации с клиентами.</td><td><a href="
+  <tr><td>6</td><td>Тема 6: Email-маркетинг: разработка и тестирование стратегий электронной коммуникации с клиентами.</td><td><a href="
 https://github.com/PolinaShavrina/-web--/blob/main/educational%20practice/pr6-email-marketing%20(1).pdf">открыть</a></td></tr>
 </table>
